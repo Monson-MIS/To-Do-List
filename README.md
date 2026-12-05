@@ -1,4 +1,4 @@
-# 📝 Desktop To-Do List (GUI + SQLite)
+📝 Desktop To-Do List (GUI + SQLite)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-CustomTkinter-1f6aa5)
@@ -36,13 +36,18 @@ This project demonstrates modular architecture, relational database management, 
 git clone https://github.com/Monson-MIS/To-Do-List.git
 cd To-Do-List
 
+text
+
 ### 2. Install dependencies
 This project requires `customtkinter` for the graphical interface:
 pip install customtkinter
 
+text
+
 ### 3. Run the application
 python run.py
 
+text
 *(Note: On macOS or Linux, you may need to use `python3 run.py`)*
 
 ---
@@ -50,12 +55,13 @@ python run.py
 ## 📂 Project Structure
 
 The project uses a modular structure to separate concerns:
-
 To-Do-List/
-├── run.py       # Entry point to launch the app
-├── app.py       # GUI logic (CustomTkinter)
-├── db.py        # Database logic (SQLite3)
+├── run.py # Entry point to launch the app
+├── app.py # GUI logic (CustomTkinter)
+├── db.py # Database logic (SQLite3)
 └── README.md
+
+text
 
 ---
 
